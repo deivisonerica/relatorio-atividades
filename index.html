@@ -156,7 +156,7 @@ input:focus { border-color: var(--primary); outline: none; }
 
         <!-- Aparece somente se houver veículo de apoio -->
         <div class="form-group" id="grupoMotorista" style="display: none;">
-            <label>Motorista:</label>
+            <label>Condutor:</label>
             <select id="motorista" onchange="salvarRascunho()">
                 <option value="">Selecione...</option>
             </select>
@@ -609,7 +609,7 @@ async function enviarRelatorio() {
          `🚚 *RECURSOS*%0A` +
         `Sky Munck: ${d.skymunck}%0A` +
         `Veículo de Apoio: ${d.veiculo_apoio}%0A` +
-        (temVeiculoApoio ? `Motorista: ${d.motorista}%0A` : ``) +
+        (temVeiculoApoio ? `Condutor: ${d.motorista}%0A` : ``) +
 
         `${sep}%0A` +
 
